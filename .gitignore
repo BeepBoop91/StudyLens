@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Local run logs
+run_log*.txt
+
+# Environment / secrets
+.env
+.env.*
+
+# Generated outputs
+*.mp3
+*.mp4
+*.wav
+*.m4a
